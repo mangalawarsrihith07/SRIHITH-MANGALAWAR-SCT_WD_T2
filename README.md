@@ -2,7 +2,7 @@
 
 A premium, futuristic stopwatch web application featuring a cyber-tech aesthetic inspired by modern AI dashboards, Tesla UI, and next-generation operating systems. Built with pure HTML, CSS, and JavaScript — no frameworks.
 
-![Quantum Stopwatch Banner](screenshots/banner.png)
+
 
 ---
 
@@ -122,18 +122,6 @@ npx serve .
 
 ---
 
-## 👤 Author
-
-**Srihith Mangalawar**
-
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-linkedin](https://linkedin.com/in/your-linkedin)
-
----
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
